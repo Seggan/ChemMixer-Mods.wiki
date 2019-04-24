@@ -1,1 +1,1 @@
-[ChemMixer Home](https://github.com/Seggan/ChemMixer/wiki/ChemMixer-Home)
+[ChemMixer Home Page](https://github.com/Seggan/ChemMixer/wiki/ChemMixer-Home)
