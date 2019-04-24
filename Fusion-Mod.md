@@ -1,0 +1,1 @@
+The fusion mod is a mod for ChemMixer that simulates the fusion of elements.
